@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: antiquewhite ;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            font-family: sans-serif;
+        }
+        .box{
+            background-color: aliceblue;
+            width: 200px;
+            margin: auto;
+          
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 20px;
+
+        }
+        .red{
+            color: rgb(124, 90, 48);
+            background-color: bisque;
+            font-size: 20px;
+            font-weight: 900;
+        }
+        .red:hover{
+            background-color: beige;
+        }
+        .led:hover{
+            background-color: beige;
+            color: brown;
+        }
+        button{
+            padding: 10px 20px;
+            border-radius: 10px;
+          
+        }
+        
+        .led{
+            background-color: rgb(139, 65, 65);
+            color: white;
+        }
+        p{
+            font-size: 25px;
+        }
+    </style>
+</head>
+<body >
+   <div class="box">
+    <p id="count"> 0 </p>
+        <button onclick="add()" class="red">+</button>
+        <button onclick="res()" class="led">Reset</button>
+        <button  onclick="sub()" class="red">-</button>
+   </div>
+    <script>
+    let count = 0
+    let output = document.getElementById("count")
+    function add() {
+        count = count + 1
+        output.textContent = count
+    }
+    function sub() {
+        count = count - 1
+        output.textContent = count
+    }
+    function res() {
+        count = 0
+        output.textContent = count
+    }
+
+    
+
+
+
+    </script>
+</body>
+</html>
